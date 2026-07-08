@@ -28,6 +28,12 @@
     header .subtitle { color: #2563eb; font-size: 0.9rem; margin-top: 4px; }
     header .meta { color: #6b7280; font-size: 0.88rem; margin-top: 8px; display: flex; gap: 16px; flex-wrap: wrap; }
     header p { margin-top: 14px; color: #374151; font-size: 0.92rem; max-width: 640px; }
+    .resume-btn {
+      display: inline-block; margin-top: 16px;
+      padding: 8px 16px; border-radius: 6px;
+      background: #2563eb; color: #fff; font-size: 0.85rem; font-weight: 600;
+    }
+    .resume-btn:hover { background: #1d4ed8; text-decoration: none; }
 
     /* SECTION */
     section { margin-bottom: 40px; }
@@ -97,17 +103,18 @@
 
   <header>
     <h1>Aniket Sharma</h1>
-    <div class="subtitle">Specialist Innovation Engineer · Agentic AI & Multi-Agent Systems · GenAI</div>
+    <div class="subtitle">AI Engineer · Agentic AI & Multi-Agent Systems · Java, Spring Boot & FastAPI</div>
     <div class="meta">
       <span>Chandigarh, India</span>
       <a href="mailto:aniket.sharma.4509@gmail.com">aniket.sharma.4509@gmail.com</a>
       <span>+91 89680 72583</span>
     </div>
     <p>
-      3+ years building production-grade Agentic AI, GenAI pipelines, and Multi-Agent Systems at Quark Software —
-      delivering for clients across Financial Services, Pharma, and Healthcare.
-      Seeking a Senior AI Engineer or Tech Lead role building agentic systems at scale.
+      3+ years building production-grade Agentic AI, GenAI pipelines, and Multi-Agent Systems powered by
+      Large Language Models (LLMs) at Quark Software — delivering for clients across Financial Services,
+      Pharma, and Healthcare. Ready to lead architecture and drive agentic systems at production scale.
     </p>
+    <a class="resume-btn" href="resources/Aniket_Sharma_Resume.pdf" download>📄 Download Resume (PDF)</a>
   </header>
 
   <hr />
@@ -125,7 +132,7 @@
       </div>
       <div class="stat">
         <div class="stat-num">20+</div>
-        <div class="stat-label">Engineers trained on LangGraph</div>
+        <div class="stat-label">Enterprise clients served</div>
       </div>
     </div>
   </section>
@@ -134,10 +141,10 @@
 
   <section>
     <h2>Technical Skills</h2>
-    <div class="skill-row"><span class="skill-key">Agentic AI</span><span class="skill-val">LangGraph, LangChain, OpenAI Agents SDK, Multi-Agent Orchestration, Agentic RAG, Autonomous Goal Planning</span></div>
-    <div class="skill-row"><span class="skill-key">GenAI & LLM</span><span class="skill-val">Prompt Engineering, Tool-Calling, Function Calling, Vector Embeddings, RAG, Fine-tuning, LLM-Agnostic Architecture</span></div>
-    <div class="skill-row"><span class="skill-key">Cloud & DevOps</span><span class="skill-val">AWS, Azure, Docker, GitHub Actions, SSE Streaming, AI/ML Pipeline Deployment</span></div>
-    <div class="skill-row"><span class="skill-key">Backend & DB</span><span class="skill-val">Python (FastAPI), Node.js, Java (Spring Boot), PostgreSQL, Pinecone, ChromaDB, Redis, Firebase Firestore</span></div>
+    <div class="skill-row"><span class="skill-key">Agentic AI</span><span class="skill-val">LangGraph, LangChain, OpenAI Agents SDK, Multi-Agent Orchestration, Agentic RAG, Model Context Protocol (MCP), Autonomous Goal Planning, Azure Document Intelligence</span></div>
+    <div class="skill-row"><span class="skill-key">GenAI, LLM & ML</span><span class="skill-val">Generative AI, Large Language Models (LLMs), Prompt Engineering, Tool/Function Calling, Vector Embeddings, RAG, Fine-Tuning, LLM-Agnostic Architecture, LLM Evaluation, Guardrails, Observability/Tracing, Azure OpenAI</span></div>
+    <div class="skill-row"><span class="skill-key">Cloud & DevOps</span><span class="skill-val">AWS, Azure, Docker, Kubernetes, CI/CD (GitHub Actions, Azure DevOps), MLOps, SSE Streaming, Agile/Scrum, Production AI Systems</span></div>
+    <div class="skill-row"><span class="skill-key">Backend & DB</span><span class="skill-val">Python (FastAPI), Java (Spring Boot), Node.js, REST APIs, Microservices Architecture, PostgreSQL, Qdrant, Redis, Firebase Firestore</span></div>
   </section>
 
   <hr />
@@ -145,48 +152,60 @@
   <section>
     <h2>Experience</h2>
 
+    <div class="job-header">
+      <div>
+        <span class="job-role">Quark Software Inc.</span>
+        <span style="color:#9ca3af; margin: 0 6px;">·</span>
+        <span class="job-company">Chandigarh, India</span>
+      </div>
+      <span class="job-date">Jan 2023 – Present</span>
+    </div>
+    <div class="job-promo">Promoted three times in three years: Intern → Associate Engineer → Innovation Engineer → Specialist Innovation Engineer.</div>
+
     <div class="job">
       <div class="job-header">
-        <div>
-          <span class="job-role">Specialist Innovation Engineer</span>
-          <span style="color:#9ca3af; margin: 0 6px;">·</span>
-          <span class="job-company">Quark Software Inc.</span>
-        </div>
+        <span class="job-role">Specialist Innovation Engineer</span>
+        <span class="job-date">Jul 2025 – Present</span>
       </div>
       <ul class="bullets">
-        <li>Architected Multi-Agent Orchestration Layer (LangGraph) for enterprise financial document auditing — replaced linear pipelines with self-correcting agentic loops, cutting review cycle time by 40%</li>
-        <li>Built production Agentic RAG pipelines with iterative retrieval and self-grading to eliminate LLM hallucinations; deployed real-time reasoning-trace streaming via SSE</li>
-        <li>Led architecture decisions and mentored engineers across GenAI projects delivering autonomous Document Intelligence Agents for Pharma and Healthcare, reducing manual data processing by 40%</li>
+        <li>Built a Multi-Agent Orchestration Layer (LangGraph) for enterprise financial document auditing — replaced linear pipelines with self-correcting agentic workflows, cutting review cycle time by 40%</li>
+        <li>Built production Agentic RAG pipelines with iterative retrieval and self-grading to reduce LLM hallucinations; added real-time reasoning-trace streaming over SSE so stakeholders observe agent decision-making live</li>
+        <li>Led architecture decisions and mentored engineers on GenAI projects, establishing the team's reference architecture</li>
+        <li>Shipped autonomous Document Intelligence Agents for Pharma and Healthcare clients, reducing manual data processing by 40%</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="job-header">
-        <div>
-          <span class="job-role">Innovation Engineer</span>
-          <span style="color:#9ca3af; margin: 0 6px;">·</span>
-          <span class="job-company">Quark Software Inc.</span>
-        </div>
+        <span class="job-role">Innovation Engineer</span>
+        <span class="job-date">Apr 2025 – Jun 2025</span>
       </div>
       <ul class="bullets">
-        <li>Built Agentic Content Generators replacing static LLM templates with agent-based peer-review loops, cutting content turnaround by 35%; engineered AI Prompt Content Type as XML-based alternative to Quark's Skills module with custom Python scripts</li>
-        <li>Led R&D design for AI-powered Document Auditing Agent — automated clause-level change summaries, flagged high-risk deletions, and version drift anomalies across contract documents</li>
+        <li>Replaced static LLM templates with agent-based peer-review content generators, cutting content turnaround by 35%; built an XML-based AI Prompt Content Type as a lighter alternative to Quark's Skills module with custom Python scripting</li>
+        <li>Led R&D on an AI-powered Document Auditing Agent on Quark Publishing Platform, adopted by 20+ enterprise clients across financial services, pharma, and IT services; cut document comparison/conversion from 1–2 days to minutes for 70–80% of cases</li>
         <li>Deployed Agentic Classification Services using zero-shot reasoning and chain-of-thought prompting, achieving 95%+ accuracy on complex unstructured data; automated deployment via AWS + GitHub Actions</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="job-header">
-        <div>
-          <span class="job-role">Associate Engineer</span>
-          <span style="color:#9ca3af; margin: 0 6px;">·</span>
-          <span class="job-company">Quark Software Inc.</span>
-        </div>
+        <span class="job-role">Associate Engineer</span>
+        <span class="job-date">Jul 2023 – Mar 2025</span>
       </div>
       <ul class="bullets">
-        <li>Designed AI-Ready Attribute Validation Service (adopted across 3 product lines) and built webhook-driven event systems triggering autonomous AI workflows on real-time enterprise data changes</li>
-        <li>Developed automated data extraction skills for academic citation ingestion; integrated Tableau visualisations for AI-driven analytical insights delivered to enterprise clients</li>
-        <li>Worked across full Quark legacy stack: Spring Boot (Java), Python (FastAPI) for AI microservices, Next.js/React for frontend — enabling seamless integration of AI agents into existing enterprise systems</li>
+        <li>Designed an AI-ready Attribute Validation Framework in Spring Boot (Java), adopted across 3 product lines; built webhook-driven event systems triggering autonomous AI workflows on real-time enterprise data changes</li>
+        <li>Built Spring Boot services integrating Tableau into automated data-extraction pipelines for academic citation ingestion, surfacing AI-driven insights in enterprise client dashboards</li>
+        <li>Worked across the full stack — Spring Boot (Java) backends, Python (FastAPI) AI microservices, Next.js/React front ends — integrating AI agents into existing systems without disrupting production</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="job-role">Intern</span>
+        <span class="job-date">Jan 2023 – Jun 2023</span>
+      </div>
+      <ul class="bullets">
+        <li>Onboarded onto Quark's Java/Spring Boot backend stack, contributing bug fixes and feature tickets while learning team engineering and code-review practices</li>
       </ul>
     </div>
   </section>
@@ -196,8 +215,8 @@
   <section>
     <h2>Achievement</h2>
     <p style="font-size:0.88rem; color:#374151;">
-      <strong>Innovation Award</strong> — End-to-end deployment of autonomous auditing agent recognised for production impact;
-      led internal workshops training 20+ engineers on LangGraph and agentic design patterns.
+      <strong>Innovation Award</strong> — End-to-end deployment of an autonomous auditing agent recognised for production impact;
+      led internal training sessions to upskill engineers on agentic design patterns.
     </p>
   </section>
 
@@ -215,9 +234,8 @@
       <div class="list-block">
         <h3>Certifications</h3>
         <ul>
-          <li>Agentic AI Engineering (Advanced Orchestration)</li>
-          <li>Prompt Engineering for AI Bootcamp</li>
-          <li>Full-Stack JavaScript: HTML5, CSS3</li>
+          <li>The Complete Agentic AI Engineering Course (2025)</li>
+          <li>The Complete Prompt Engineering for AI Bootcamp (2025)</li>
         </ul>
       </div>
     </div>

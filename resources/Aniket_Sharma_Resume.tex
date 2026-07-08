@@ -1,0 +1,138 @@
+%-------------------------------------------------------------------------------
+% Aniket Sharma — Resume (table-free layout)
+% Compile with: pdflatex Aniket_Sharma_Resume.tex
+%-------------------------------------------------------------------------------
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[a4paper,top=0.7cm,bottom=0.7cm,left=1.05cm,right=1.05cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{parskip}
+\setlength{\parskip}{3pt}
+\linespread{0.96}
+
+\definecolor{accent}{HTML}{000000}
+\definecolor{rulegray}{HTML}{999999}
+\definecolor{midgray}{HTML}{555555}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% ---------- Section styling ----------
+\titleformat{\section}
+  {\large\bfseries\color{accent}}
+  {}{0em}
+  {\MakeUppercase}
+  [\vspace{-0.55em}\textcolor{rulegray}{\rule{\textwidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{0.6em}{0.35em}
+
+% ---------- Custom commands (no tables used) ----------
+\newcommand{\resumeheader}[2]{%
+  {\centering
+   {\huge\bfseries #1}\\[1pt]
+   {\color{midgray}\bfseries #2}\\[3pt]
+  \par}
+}
+
+% Company line: company — location  ......  dates (flush left/right via \hfill, not tabular)
+\newcommand{\company}[3]{%
+  \vspace{2pt}
+  {\large\bfseries #1} \,\textbar\, {\itshape #2} \hfill {\bfseries #3}\par
+  \vspace{1pt}
+}
+
+% Sub-role line under a company: role ...... dates
+\newcommand{\subrole}[2]{%
+  \vspace{3pt}
+  {\bfseries #1} \hfill {\itshape #2}\par
+  \vspace{1pt}
+}
+
+% Skill line: category label + inline list
+\newcommand{\skillline}[2]{%
+  {\bfseries\color{midgray}#1:} #2\par\vspace{2pt}
+}
+
+\setlist[itemize]{leftmargin=1.2em, itemsep=2pt, parsep=0pt, topsep=2pt, label=\textcolor{midgray}{\small$\blacktriangleright$}}
+
+\begin{document}
+
+% =============================== HEADER ===============================
+\resumeheader{Aniket Sharma}{AI Engineer \,\textbar\, Agentic AI \& Multi-Agent Systems \,\textbar\, Java, Spring Boot \& FastAPI}
+
+{\centering
+Chandigarh, India \,\textbar\, +91 89680 72583 \,\textbar\,
+\href{mailto:aniket.sharma.4509@gmail.com}{aniket.sharma.4509@gmail.com} \,\textbar\,
+\href{https://linkedin.com/in/aniketdevx}{linkedin.com/in/aniketdevx} \,\textbar\,
+\href{https://github.com/aniketdevx}{github.com/aniketdevx}
+\par}
+
+% =============================== SUMMARY ===============================
+\section{Summary}
+AI engineer with 3+ years at Quark Software building agentic systems, Generative AI (GenAI) pipelines, and multi-agent architectures powered by Large Language Models (LLMs) for clients in financial services, pharma, and healthcare. Specialized in \textbf{LangGraph and Agentic RAG}, with measurable outcomes: \textbf{up to 40\% reduction in operational overhead} and \textbf{95\%+ accuracy} on unstructured data classification. Ready to lead architecture and drive agentic systems at production scale.
+
+% =============================== SKILLS ===============================
+\section{Technical Skills}
+\skillline{Agentic AI}{LangGraph, LangChain, OpenAI Agents SDK, Multi-Agent Orchestration, Agentic RAG, Model Context Protocol (MCP), Autonomous Goal Planning, Azure Document Intelligence}
+\skillline{GenAI, LLM \& ML}{Generative AI, Large Language Models (LLMs), Prompt Engineering, Tool/Function Calling, Vector Embeddings, Retrieval-Augmented Generation (RAG), Fine-Tuning, LLM-Agnostic Architecture, LLM Evaluation, Guardrails, Observability/Tracing, Azure OpenAI}
+\skillline{Cloud \& DevOps}{AWS, Azure, Docker, Kubernetes, CI/CD (GitHub Actions, Azure DevOps), MLOps, SSE Streaming, Agile/Scrum, Production AI Systems}
+\skillline{Backend \& Databases}{Python (FastAPI), Java (Spring Boot), Node.js, REST APIs, Microservices Architecture, PostgreSQL, Qdrant, Redis, Firebase Firestore}
+
+% =============================== EXPERIENCE ===============================
+\section{Professional Experience}
+
+\company{Quark Software Inc.}{Chandigarh, India}{Jan 2023 -- Present}
+{\color{midgray}\itshape Promoted three times in three years: Intern $\rightarrow$ Associate Engineer $\rightarrow$ Innovation Engineer $\rightarrow$ Specialist Innovation Engineer.}\par
+
+\subrole{Specialist Innovation Engineer}{Jul 2025 -- Present}
+\begin{itemize}
+  \item Built a \textbf{multi-agent orchestration layer in LangGraph}, replacing linear document-review pipelines with self-correcting agentic workflows for enterprise financial auditing --- cutting review cycle time by \textbf{40\%}.
+  \item Delivered \textbf{production Agentic RAG pipelines} with iterative retrieval and self-grading to \textbf{reduce LLM hallucinations}.
+  \item Added real-time reasoning-trace streaming over SSE, letting stakeholders observe agent decision-making live.
+  \item \textbf{Led architecture decisions and mentored engineers} on GenAI projects, establishing the team's reference architecture.
+  \item Shipped autonomous Document Intelligence Agents for pharma and healthcare clients, reducing manual data processing by \textbf{40\%}.
+\end{itemize}
+
+\subrole{Innovation Engineer}{Apr 2025 -- Jun 2025}
+\begin{itemize}
+  \item Replaced static LLM templates with agent-based peer-review content generators, cutting content turnaround by \textbf{35\%}.
+  \item Built an XML-based AI Prompt Content Type as a lighter alternative to Quark's Skills module, editable via the Rich Text Editor with custom Python scripting.
+  \item Led R\&D on an \textbf{AI-powered Document Auditing Agent} on Quark Publishing Platform, adopted by \textbf{20+ enterprise clients} across financial services, pharma, and IT services.
+  \item Cut document comparison/conversion time \textbf{from 1--2 days to minutes} for 70--80\% of cases via clause-level change summaries, high-risk deletion flags, and version-drift anomaly detection for legal and compliance teams.
+  \item Deployed \textbf{Agentic Classification Services} using zero-shot reasoning and chain-of-thought prompting, achieving \textbf{95\%+ accuracy} on complex unstructured data; automated the deployment pipeline with AWS and GitHub Actions.
+\end{itemize}
+
+\subrole{Associate Engineer}{Jul 2023 -- Mar 2025}
+\begin{itemize}
+  \item Designed an \textbf{AI-ready Attribute Validation Framework} in Spring Boot (Java), adopted across \textbf{3 product lines}.
+  \item Built webhook-driven event systems triggering autonomous AI workflows on real-time enterprise data changes.
+  \item Built Spring Boot services integrating Tableau into automated data-extraction pipelines for academic citation ingestion, surfacing AI-driven insights in enterprise client dashboards.
+  \item Worked across the full stack --- Spring Boot (Java) backends, Python (FastAPI) AI microservices, and Next.js/React front ends --- integrating AI agents into existing systems without disrupting production.
+\end{itemize}
+
+\subrole{Intern}{Jan 2023 -- Jun 2023}
+\begin{itemize}
+  \item Onboarded onto Quark's Java/Spring Boot backend stack, contributing bug fixes and feature tickets while learning team engineering and code-review practices.
+\end{itemize}
+
+% =============================== EDUCATION ===============================
+\section{Education \& Certifications}
+{\bfseries B.Tech, Computer Science (CGPA: 8.6)} \,\textbar\, {\itshape Punjabi University, Patiala} \hfill {\bfseries 2019 -- 2023}
+
+\vspace{2pt}
+{\bfseries\color{midgray}Certifications:} The Complete Agentic AI Engineering Course (2025); The Complete Prompt Engineering for AI Bootcamp (2025)
+
+% =============================== ACHIEVEMENTS ===============================
+\section{Achievements}
+\begin{itemize}
+  \item Won \textbf{Quark's Innovation Award} for end-to-end deployment of an autonomous auditing agent recognized for production impact.
+  \item Led internal training sessions to upskill engineers on agentic design patterns.
+\end{itemize}
+
+\end{document}
