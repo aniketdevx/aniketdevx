@@ -1,10 +1,10 @@
 %-------------------------------------------------------------------------------
-% Aniket Sharma — Resume (table-free layout)
-% Compile with: pdflatex Aniket_Sharma_Resume.tex
+% Aniket Sharma — Resume (table-free, ATS-safe, single column)
+% Compile with: tectonic Aniket_Sharma_Resume.tex   (or: pdflatex ...)
 %-------------------------------------------------------------------------------
 \documentclass[10pt,a4paper]{article}
 
-\usepackage[a4paper,top=0.7cm,bottom=0.7cm,left=1.05cm,right=1.05cm]{geometry}
+\usepackage[a4paper,top=0.55cm,bottom=0.5cm,left=0.85cm,right=0.85cm]{geometry}
 \usepackage[hidelinks]{hyperref}
 \usepackage{enumitem}
 \usepackage{titlesec}
@@ -14,64 +14,80 @@
 \usepackage{helvet}
 \renewcommand{\familydefault}{\sfdefault}
 \usepackage{parskip}
-\setlength{\parskip}{3pt}
-\linespread{0.96}
+\setlength{\parskip}{0.5pt}
+\linespread{0.90}
 
-\definecolor{accent}{HTML}{000000}
-\definecolor{rulegray}{HTML}{999999}
+% Left-align (no justification) + keep tech terms/brand names unbroken
+\raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\tolerance=1000
+
+% ---------- Palette (accent matches portfolio site #1D4ED8) ----------
+\definecolor{accent}{HTML}{1A1A1A}
+\definecolor{accentsoft}{HTML}{BFBFBF}
+\definecolor{darkink}{HTML}{000000}
 \definecolor{midgray}{HTML}{555555}
+\definecolor{rulegray}{HTML}{BFBFBF}
+
+\hypersetup{urlcolor=accent}
 
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 
 % ---------- Section styling ----------
 \titleformat{\section}
-  {\large\bfseries\color{accent}}
+  {\normalsize\bfseries\color{accent}}
   {}{0em}
   {\MakeUppercase}
-  [\vspace{-0.55em}\textcolor{rulegray}{\rule{\textwidth}{0.6pt}}]
-\titlespacing*{\section}{0pt}{0.6em}{0.35em}
+  [\vspace{-0.5em}\textcolor{accentsoft}{\rule{\textwidth}{1.1pt}}]
+\titlespacing*{\section}{0pt}{0.5em}{0.28em}
 
 % ---------- Custom commands (no tables used) ----------
 \newcommand{\resumeheader}[2]{%
   {\centering
-   {\huge\bfseries #1}\\[1pt]
-   {\color{midgray}\bfseries #2}\\[3pt]
+   {\huge\bfseries\color{darkink} #1}\\[2pt]
+   {\color{accent}\bfseries #2}\\[3pt]
   \par}
 }
 
-% Company line: company — location  ......  dates (flush left/right via \hfill, not tabular)
+% Company line: company (dark) — location (italic gray) ...... dates (bold right)
 \newcommand{\company}[3]{%
-  \vspace{2pt}
-  {\large\bfseries #1} \,\textbar\, {\itshape #2} \hfill {\bfseries #3}\par
   \vspace{1pt}
+  {\large\bfseries\color{darkink} #1} \,\textcolor{rulegray}{\textbar}\, {\itshape\color{midgray} #2} \hfill {\bfseries\color{darkink} #3}\par
 }
 
-% Sub-role line under a company: role ...... dates
+% Sub-role line under a company: role (accent) ...... dates (italic gray)
 \newcommand{\subrole}[2]{%
-  \vspace{3pt}
-  {\bfseries #1} \hfill {\itshape #2}\par
-  \vspace{1pt}
+  \vspace{2pt}
+  {\bfseries\color{accent} #1} \hfill {\itshape\color{midgray} #2}\par
 }
 
-% Skill line: category label + inline list
+% Skill line: category label (accent) + inline list
 \newcommand{\skillline}[2]{%
-  {\bfseries\color{midgray}#1:} #2\par\vspace{2pt}
+  {\bfseries\color{accent}#1:}\, #2\par\vspace{1.5pt}
 }
 
-\setlist[itemize]{leftmargin=1.2em, itemsep=2pt, parsep=0pt, topsep=2pt, label=\textcolor{midgray}{\small$\blacktriangleright$}}
+% contact item: icon + text with a little breathing room
+\newcommand{\csep}{\hspace{0.5em}\textcolor{rulegray}{\textbar}\hspace{0.5em}}
+
+\setlist[itemize]{leftmargin=1.2em, itemsep=1.5pt, parsep=0pt, topsep=1pt,
+  label=\textcolor{accent}{\footnotesize$\blacktriangleright$}}
 
 \begin{document}
 
 % =============================== HEADER ===============================
 \resumeheader{Aniket Sharma}{AI Engineer \,\textbar\, Agentic AI \& Multi-Agent Systems \,\textbar\, Java, Spring Boot \& FastAPI}
 
-{\centering
-Chandigarh, India \,\textbar\, +91 89680 72583 \,\textbar\,
-\href{mailto:aniket.sharma.4509@gmail.com}{aniket.sharma.4509@gmail.com} \,\textbar\,
-\href{https://linkedin.com/in/aniketdevx}{linkedin.com/in/aniketdevx} \,\textbar\,
+{\centering\color{midgray}
+Chandigarh, India \csep
++91 89680 72583 \csep
+\href{mailto:aniket.sharma.4509@gmail.com}{aniket.sharma.4509@gmail.com}\\[2pt]
+\href{https://linkedin.com/in/aniketdevx}{linkedin.com/in/aniketdevx} \csep
 \href{https://github.com/aniketdevx}{github.com/aniketdevx}
 \par}
+
+\vspace{2pt}
 
 % =============================== SUMMARY ===============================
 \section{Summary}
@@ -123,10 +139,10 @@ AI engineer with 3+ years at Quark Software building agentic systems, Generative
 
 % =============================== EDUCATION ===============================
 \section{Education \& Certifications}
-{\bfseries B.Tech, Computer Science (CGPA: 8.6)} \,\textbar\, {\itshape Punjabi University, Patiala} \hfill {\bfseries 2019 -- 2023}
+{\bfseries\color{darkink} B.Tech, Computer Science (CGPA: 8.6)} \,\textcolor{rulegray}{\textbar}\, {\itshape\color{midgray} Punjabi University, Patiala} \hfill {\bfseries\color{darkink} 2019 -- 2023}
 
-\vspace{2pt}
-{\bfseries\color{midgray}Certifications:} The Complete Agentic AI Engineering Course (2025); The Complete Prompt Engineering for AI Bootcamp (2025)
+\vspace{3pt}
+{\bfseries\color{accent}Certifications:}\, The Complete Agentic AI Engineering Course (2025); The Complete Prompt Engineering for AI Bootcamp (2025)
 
 % =============================== ACHIEVEMENTS ===============================
 \section{Achievements}
